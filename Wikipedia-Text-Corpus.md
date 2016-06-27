@@ -35,6 +35,9 @@
 
 **விக்கிநூல்கள்** - சுமார் 17 ஆயிரம் வார்த்தைகள்
 
+**முன் தேவைகள்**:
+[wiki-api python library](https://github.com/richardasaurus/wiki-api)
+
 சுருக்கப்பட்ட தமிழ் உரைத்தொகுப்பு (text corpus) பெற வெளியீட்டை (Release v0.5-alpha) பதிவிறக்கவும். ஏதாவது பிரச்சினை வந்தால் அல்லது பரிந்துரை இருந்தால் இங்கு ஒரு புதிய Issue உருவாக்குங்கள்.
 
 **License**: Please note that Wikipedia text is available under the Creative Commons Attribution-ShareAlike License; additional terms may apply.
