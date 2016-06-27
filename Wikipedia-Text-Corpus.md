@@ -12,6 +12,7 @@
 
 3. சமூகம்
 
+
 4. தமிழ்
 
 5. தொழினுட்பம்
@@ -57,3 +58,7 @@
 விக்கிசெய்தி - சுமார் 0.4 மில்லியன் வார்த்தைகள்
 
 விக்கிநூல்கள் - சுமார் 17 ஆயிரம் வார்த்தைகள்
+
+**License**: Please note that Wikipedia text is available under the Creative Commons Attribution-ShareAlike License; additional terms may apply.
+
+**Acknowledgement**: Many thanks to Richard O’Dwyer of UK for developing a Python library to access Wikipedia content through its API and sharing it as open source.
