@@ -40,7 +40,7 @@
 **குறிப்புகள்**:
 
 1. முன் தேவைகள்: [wiki-api python library](https://github.com/richardasaurus/wiki-api).
-2. API நிரல்கள் பைதான் 3-ல் எழுதப்பட்டது.
+2. API நிரல்கள் பைதான் 3-ல் எழுதப்பட்டவை.
 
 **License**: Please note that Wikipedia text is available under the Creative Commons Attribution-ShareAlike License; additional terms may apply.
 
