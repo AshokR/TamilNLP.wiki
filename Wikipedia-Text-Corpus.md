@@ -44,4 +44,4 @@
 
 **License**: Please note that Wikipedia text is available under the Creative Commons Attribution-ShareAlike License; additional terms may apply.
 
-**Acknowledgement**: Many thanks to Richard O’Dwyer of UK for developing a Python library to access Wikipedia content through its API and sharing it as open source.
+**Acknowledgement**: Many thanks to Richard O’Dwyer of UK for developing the wiki-api Python library to access Wikipedia content through its API and sharing it as open source.
