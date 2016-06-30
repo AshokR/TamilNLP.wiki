@@ -24,4 +24,6 @@
 7. **இரண்டு வார்த்தைகள் இணை நிகழ்வு**: Tools -> Cooccurrences.
 8. **துணை உரைத்தொகுப்பு**: நீங்கள் ஒன்று முழு உரைத்தொகுப்பு அல்லது அதன் தேர்ந்தெடுக்கப்பட்ட பகுதிகளில் ஆய்வு செய்யலாம். நீங்கள் பகுதிகளை ஆய்வு செய்ய வேண்டும் என்றால், முதலில் ஒரு துணை உரைத்தொகுப்பை உருவாக்க வேண்டும். Corpus -> Sub-Corpus.
 
+[[Images/TXM_Wikicorpus.png]]
+
 **Acknowledgement**: Many thanks to [the TXM team in Lyon, France](http://textometrie.ens-lyon.fr/spip.php?rubrique86&lang=fr) for sharing it as open source.
