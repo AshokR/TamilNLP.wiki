@@ -8,3 +8,4 @@ Welcome to the TamilNLP wiki!
 #### [தமிழ் வாக்கியப் பிரிப்பான்](https://github.com/AshokR/TamilNLP/wiki/Tamil-Sentence-Splitter)
 #### [அடிக்கடி பயன்படுத்தும் இடைச்சொற்கள் (Stopwords)](https://github.com/AshokR/TamilNLP/wiki/Stopwords)
 #### [சொற்பிழைத்திருத்தி](https://github.com/AshokR/TamilNLP/wiki/Spell-Checker)
+#### [ஒமேகாடி (OmegaT) கணினி உதவி மொழிபெயர்ப்பு கருவி](https://github.com/AshokR/TamilNLP/wiki/OmegaT-Computer-Assisted-Translation-tool)
