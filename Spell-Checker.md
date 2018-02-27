@@ -14,6 +14,13 @@
 ஆக மொத்தம் இந்த சுமார் 30,000 வரிகள் கொண்ட ஒட்டுக்கோப்பு  2 கோடிக்கு மேலான வினைச்சொல் மற்றும் பெயர்ச்சொல் வேறுபாடுகளை உருவாக்குகின்றது!
 
 நீங்கள் இக்கோப்புகளை லிபர் ஆபிஸ், ஓபன் ஆபிஸ் முதலான அலுவலக உற்பத்தித்திறன் மென்பொருட்களிலும், பயர்பாஃக்ஸ் முதலான உலாவிகளிலும், ஜிஎடிட், நோட்பாட்++, ஈமாக்ஸ் முதலான உரைத்தொகுப்பிகளிலும் ஹன்ஸ்பெல் நிறுவி பயன்படுத்தலாம். நான் இதுவரை ஜிஎடிட்டில் (உபுன்டு லினக்ஸ்) மட்டுமே சோதித்துப்பார்த்துள்ளேன்:
+1. In Ubuntu Linux, Gedit uses Hunspell by default for spell checking.
+2. If it is not already installed, use your computer's software installer or package manager to install Hunspell.
+3. Copy the downloaded dictionary file (ta_IN.dic) and the affix file (ta_IN.aff) to the /usr/share/hunspell folder where Hunspell stores the .dic and .aff files for all the other languages.
+4. In Gedit go to Tools -> Set Language. You should now see 'Tamil (India)' as one of the options. Select it.
+5. Open a Tamil text file.
+6. Go to Tools -> Check Spelling. You should now be able to check the spelling of Tamil text.
+
 ![ஜிஎடிட்டில் ஹன்ஸ்பெல் சொற்பிழைத்திருத்தி](https://github.com/AshokR/TamilNLP/blob/master/Images/gedit_tamil_spell_check.png)
 
 நீங்கள் .dic மற்றும் .aff அடங்கிய சுருக்கப்பட்ட கோப்பை [இத்தளத்தின் வெளியீடு பக்கத்தில் இருந்து பதிவிறக்க முடியும்](https://github.com/AshokR/TamilNLP/releases). ஏதாவது பிரச்சினை வந்தால் அல்லது பரிந்துரை இருந்தால் இங்கு ஒரு புதிய Issue உருவாக்குங்கள்.
