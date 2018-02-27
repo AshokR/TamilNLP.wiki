@@ -17,7 +17,7 @@
 1. In Ubuntu Linux, Gedit uses Hunspell by default for spell checking.
 2. If it is not already installed, use your computer's software installer or package manager to install Hunspell.
 3. Copy the downloaded dictionary file (ta_IN.dic) and the affix file (ta_IN.aff) to the /usr/share/hunspell folder where Hunspell stores the .dic and .aff files for all the other languages.
-4. In Gedit go to Tools -> Set Language. You should now see 'Tamil (India)' as one of the options. Select it.
+4. In Gedit, go to Tools -> Set Language. You should now see 'Tamil (India)' as one of the options. Select it.
 5. Open a Tamil text file.
 6. Go to Tools -> Check Spelling. You should now be able to check the spelling of Tamil text.
 
