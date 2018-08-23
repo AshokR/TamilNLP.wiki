@@ -34,8 +34,7 @@ This tool can be used for training the tagger for Tamil using a tagged corpus th
 ## Tips for preparing a tagged Tamil text for training
 1. Manually scan and remove
 * URL fragments that have //
-2. GEdit Find-and-replace:
-* Punctuation clean-up (only commas, full stops and question marks are allowed):
+2. GEdit Find-and-replace - Punctuation clean-up (only commas, full stops and question marks are allowed):
 * Remove any single and double quotes.
 * Remove (or replace with comma) any semicolons and colons.
 * Remove any paranthses (){}[]
