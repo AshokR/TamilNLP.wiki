@@ -34,7 +34,7 @@ This tool can be used for training the tagger for Tamil using a tagged corpus th
 ## Tips for preparing a tagged Tamil text for training
 1. Manually scan and remove
 * URL fragments that have //
-1. GEdit Find-and-replace:
+2. GEdit Find-and-replace:
 * Punctuation clean-up (only commas, full stops and question marks are allowed):
 * Remove any single and double quotes.
 * Remove (or replace with comma) any semicolons and colons.
@@ -43,14 +43,14 @@ This tool can be used for training the tagger for Tamil using a tagged corpus th
 * Convert all exclamation marks to dots.
 * Add a space in front of all commas.
 * Add a space in front of all sentence-ending dots and question marks.
-1. Insert a carriage return at the end of each sentence so that there is one sentence per line.
+3. Insert a carriage return at the end of each sentence so that there is one sentence per line.
 ## Convert your existing POS tag format to the one that the RDRPOSTagger expects
 I wrote a small Python script for converting the Amrita tag format that I had to the RDR format. I will soon upload it to GitHub.
 ## Training for Tamil using the clean formatted Tamil corpus
 Once the tagged corpus is available (RDR calls this the gold standard training corpus) and is in the RDRPOSTagger format, training is very simple:
 1. Change directory to
 `/your/path/RDRPOSTagger/pSCRDRtagger`
-1. Run the command
+2. Run the command
 `python RDRPOSTagger.py train /your/path/tamil_corpus_tagged_in_rdr_format.txt` 
 If all goes well, this will produce two files. A model file with the extension .RDR and a lexicon file with an extension .DICT will be generated in the same directory containing the gold standard training corpus. These files can then be used for tagging raw Tamil text.
 ## Tamil POS Tagging using the model and lexicon files generated in the training process
