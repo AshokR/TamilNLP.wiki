@@ -44,7 +44,7 @@ This tool can be used for training the tagger for Tamil using a tagged corpus th
 * Add a space in front of all sentence-ending dots and question marks.
 3. Insert a carriage return at the end of each sentence so that there is one sentence per line.
 ## Convert your existing POS tag format to the one that the RDRPOSTagger expects
-I wrote a small Python script for converting the Amrita tag format that I had to the RDR format. I have uploaded ConvertAmritaToRDR.py to the TamilNLP repo here.
+I wrote a small Python script for converting the Amrita tag format that I had to the RDR format. [I have uploaded ConvertAmritaToRDR.py to the TamilNLP repo here](https://github.com/AshokR/TamilNLP/blob/master/ConvertAmritaToRDR.py).
 ## Training for Tamil using the clean formatted Tamil corpus
 Once the tagged corpus is available (RDR calls this the gold standard training corpus) and is in the RDRPOSTagger format, training is very simple:
 1. Change directory to
