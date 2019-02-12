@@ -41,7 +41,7 @@
 
 **குறிப்புகள்**:
 
-1. நான் இந்த உரைத்தொகுப்பை விக்கிப்பீடியா API வழியாக பிரித்தெடுத்த பைத்தான் நிரல்களையும் பகிர்ந்து கொண்டுள்ளேன் ([பிரிவுகள் மற்றும் துணை பிரிவுகள் மூலம் பிரித்தெடுத்தல்](https://github.com/AshokR/TamilNLP/blob/master/WikiByCategory.py); [பக்கம் மற்றும் தலைப்பு மூலம் பிரித்தெடுத்தல்](https://github.com/AshokR/TamilNLP/blob/master/WikiByPage.py)). முன் தேவைகள்: [wiki-api python library](https://github.com/richardasaurus/wiki-api).
+1. நான் இந்த உரைத்தொகுப்பை விக்கிப்பீடியா API வழியாக பிரித்தெடுத்த பைத்தான் நிரல்களையும் பகிர்ந்து கொண்டுள்ளேன் ([பிரிவுகள் மற்றும் துணை பிரிவுகள் மூலம் பிரித்தெடுத்தல்](https://github.com/AshokR/TamilNLP/blob/master/WikiByCategory.py); [பக்கம் மற்றும் தலைப்பு மூலம் பிரித்தெடுத்தல்](https://github.com/AshokR/TamilNLP/blob/master/WikiByPage.py)). முன் தேவைகள்: [wiki-api python library](https://github.com/richardasaurus/wiki-api) அல்லது [wiki-api python library] (https://github.com/richardARPANET/wiki-api).
 2. API நிரல்கள் பைதான் 3-ல் எழுதப்பட்டவை.
 3. தெரிந்த பிரச்சினைகள்: விக்கிமூலத்தில் பல இடங்களில் ஆ என்ற எழுத்து மட்டும் விட்டுப்போயிருக்கிறது. ஆகவில்லை, ஆயினும், ஆனாலும் என்பவை கவில்லை, யினும், னாலும் என்றே உள்ளன. ஃ என்ற எழுத்து ஒரு பெரிய புள்ளியாக (•ப்ரான்ஸ்) உள்ளது. இவை ஒளி எழுத்துணரி (OCR) மென்பொருள் வழுவாக இருக்கலாம்.
 
