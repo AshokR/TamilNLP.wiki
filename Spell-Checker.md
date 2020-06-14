@@ -24,4 +24,10 @@
 
 ![ஜிஎடிட்டில் ஹன்ஸ்பெல் சொற்பிழைத்திருத்தி](https://github.com/AshokR/TamilNLP/blob/master/Images/gedit_tamil_spell_check.png)
 
+Developer notes:
+You can keep a single base verb in a dic file and run the Hunspell unmunch command (This is deprecated in newer versions of Hunspell. Instead use wordforms command.) to generate the first pass inflected forms:
+unmunch ta_IN_single.dic ta_IN.aff > listwords_firstpass.txt
+You can then use that generated file as a dic file and run the Hunspell unmunch command again as a second pass to generate all the inflected (surface) forms for that base verb:
+unmunch listwords_firstpass.dic ta_IN.aff > listwords.txt
+
 நீங்கள் .dic மற்றும் .aff அடங்கிய சுருக்கப்பட்ட கோப்பை [இத்தளத்தின் வெளியீடு பக்கத்தில் இருந்து பதிவிறக்க முடியும்](https://github.com/AshokR/TamilNLP/releases). ஏதாவது பிரச்சினை வந்தால் அல்லது பரிந்துரை இருந்தால் இங்கு ஒரு புதிய Issue உருவாக்குங்கள்.
