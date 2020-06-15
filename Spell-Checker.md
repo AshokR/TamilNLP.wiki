@@ -24,7 +24,9 @@
 
 ![ஜிஎடிட்டில் ஹன்ஸ்பெல் சொற்பிழைத்திருத்தி](https://github.com/AshokR/TamilNLP/blob/master/Images/gedit_tamil_spell_check.png)
 
-Developer notes:
+## Developer notes
+
+# Generating inflected forms of Tamil verbs:
 
 * You can keep [a single base verb in a dic file](https://github.com/AshokR/TamilNLP/blob/master/Resources/unmunch/listwords.txt) and run the Hunspell unmunch command (This is deprecated in newer versions of Hunspell. Instead use wordforms command.) to generate the first pass inflected forms:
 
@@ -33,5 +35,9 @@ Developer notes:
 * You can then [use that generated file as a dic file](https://github.com/AshokR/TamilNLP/blob/master/Resources/unmunch/listwords_firstpass.dic) and run the Hunspell unmunch command again as a second pass to generate [all the inflected (surface) forms](https://github.com/AshokR/TamilNLP/blob/master/Resources/unmunch/listwords.txt) for that base verb:
 
 `unmunch listwords_firstpass.dic ta_IN.aff > listwords.txt`
+
+# Generating inflected forms of Tamil nouns:
+
+We can follow the same process as above, to generate the inflected forms of Tamil nouns in two passes. [Sample unmunch files for nouns are in the unmunch/nouns folder](https://github.com/AshokR/TamilNLP/tree/master/Resources/unmunch/nouns).
 
 நீங்கள் .dic மற்றும் .aff அடங்கிய சுருக்கப்பட்ட கோப்பை [இத்தளத்தின் வெளியீடு பக்கத்தில் இருந்து பதிவிறக்க முடியும்](https://github.com/AshokR/TamilNLP/releases). ஏதாவது பிரச்சினை வந்தால் அல்லது பரிந்துரை இருந்தால் இங்கு ஒரு புதிய Issue உருவாக்குங்கள்.
