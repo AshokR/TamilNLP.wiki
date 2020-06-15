@@ -26,7 +26,7 @@
 
 ## Developer notes
 
-# Generating inflected forms of Tamil verbs:
+### Generating inflected forms of Tamil verbs
 
 * You can keep [a single base verb in a dic file](https://github.com/AshokR/TamilNLP/blob/master/Resources/unmunch/listwords.txt) and run the Hunspell unmunch command (This is deprecated in newer versions of Hunspell. Instead use wordforms command.) to generate the first pass inflected forms:
 
@@ -36,7 +36,7 @@
 
 `unmunch listwords_firstpass.dic ta_IN.aff > listwords.txt`
 
-# Generating inflected forms of Tamil nouns:
+### Generating inflected forms of Tamil nouns
 
 We can follow the same process as above, to generate the inflected forms of Tamil nouns in two passes. [Sample unmunch files for nouns are in the unmunch/nouns folder](https://github.com/AshokR/TamilNLP/tree/master/Resources/unmunch/nouns).
 
