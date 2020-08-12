@@ -50,7 +50,7 @@ Once the tagged corpus is available (RDR calls this the gold standard training c
 1. Change directory to
 `/your/path/RDRPOSTagger/pSCRDRtagger`
 2. Run the command
-`python RDRPOSTagger.py train /your/path/tamil_corpus_tagged_in_rdr_format.txt` 
+`python RDRPOSTagger.py train [/your/path/tamil_corpus_tagged_in_rdr_format.txt](https://github.com/AshokR/TamilNLP/blob/master/Resources/tamil_corpus_tagged_in_rdr_format.txt)` 
 If all goes well, this will produce two files. A model file with the extension .RDR and a lexicon file with an extension .DICT will be generated in the same directory containing the gold standard training corpus. These files can then be used for tagging raw Tamil text.
 ## Tamil POS Tagging using the model and lexicon files generated in the training process
 Run this command:
