@@ -49,8 +49,9 @@ I wrote a small Python script for converting the Amrita tag format that I had to
 Once the tagged corpus is available (RDR calls this the gold standard training corpus) and is in the RDRPOSTagger format, training is very simple:
 1. Change directory to
 `/your/path/RDRPOSTagger/pSCRDRtagger`
-2. Run the command
-`python RDRPOSTagger.py train [/your/path/tamil_corpus_tagged_in_rdr_format.txt](https://github.com/AshokR/TamilNLP/blob/master/Resources/tamil_corpus_tagged_in_rdr_format.txt)` 
+2. [The Tamil text file that I used for training is here](https://github.com/AshokR/TamilNLP/blob/master/Resources/tamil_corpus_tagged_in_rdr_format.txt).
+3. Run the command
+`python RDRPOSTagger.py train /your/path/tamil_corpus_tagged_in_rdr_format.txt` 
 If all goes well, this will produce two files. A model file with the extension .RDR and a lexicon file with an extension .DICT will be generated in the same directory containing the gold standard training corpus. These files can then be used for tagging raw Tamil text.
 ## Tamil POS Tagging using the model and lexicon files generated in the training process
 Run this command:
