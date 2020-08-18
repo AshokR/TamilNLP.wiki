@@ -9,3 +9,5 @@ Welcome to the TamilNLP wiki!
 #### [அடிக்கடி பயன்படுத்தும் இடைச்சொற்கள் (Stopwords)](https://github.com/AshokR/TamilNLP/wiki/Stopwords)
 #### [சொற்பிழைத்திருத்தி](https://github.com/AshokR/TamilNLP/wiki/Spell-Checker)
 #### [ஒமேகாடி (OmegaT) கணினி உதவி மொழிபெயர்ப்பு கருவி](https://github.com/AshokR/TamilNLP/wiki/OmegaT-Computer-Assisted-Translation-tool)
+#### [தமிழ்ச்சொற்களின் நிகழ்வெண் பட்டியல் (Frequency List)](https://github.com/AshokR/TamilNLP/wiki/Tamil-Word-Frequency-List)
+#### [முகவடிகளின் (emojis) பெயர்கள் தமிழாக்கம்](https://github.com/AshokR/TamilNLP/wiki/Tamil-translation-of-names-of-OpenShot-emojis)
