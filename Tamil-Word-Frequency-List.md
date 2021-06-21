@@ -5,4 +5,4 @@
  - 2,000 சொற்கள் = 80% பேச்சு
  - 10,000 சொற்கள் = 99% பேச்சு
 
-விக்கிப்பீடியா தமிழ் உரைத்தொகுப்பை (text corpus) எடுத்து TXM உரைத்தொகுப்பு பகுப்பாய்வு செய்யும் கருவி பயன்படுத்தி இந்த நிகழ்வெண் பட்டியல் தயாரித்தேன். [இந்தக் கோப்பு](https://github.com/AshokR/TamilNLP/blob/master/Resources/Tamil_Wikicorpus_Lexicon_sorted_by_frequency.csv) தமிழ்ச்சொல்லும் அதன் நிகழ்வெண்ணும் கமாவால் பிரிக்கப்பட்ட மதிப்புகள் (comma separated values - csv) வடிவத்தில் உள்ளது.
+விக்கிப்பீடியா தமிழ் உரைத்தொகுப்பை (text corpus) எடுத்து TXM உரைத்தொகுப்பு பகுப்பாய்வு செய்யும் கருவி பயன்படுத்தி இந்த நிகழ்வெண் பட்டியல் தயாரித்தேன். [இந்தக் கோப்பு](https://github.com/AshokR/TamilNLP/blob/master/tamilnlp/Resources/Tamil_Wikicorpus_Lexicon_sorted_by_frequency.csv) தமிழ்ச்சொல்லும் அதன் நிகழ்வெண்ணும் கமாவால் பிரிக்கப்பட்ட மதிப்புகள் (comma separated values - csv) வடிவத்தில் உள்ளது.
