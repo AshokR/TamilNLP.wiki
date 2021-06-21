@@ -3,7 +3,7 @@
 
 [RDRPOSTagger என்ற கட்டற்ற சொல்வகைக் குறியீடு செய்யும் மென்பொருளை (POS tagger) ](https://github.com/datquocnguyen/RDRPOSTagger) பயன்படுத்தி நீங்கள் உங்கள் தமிழ் உரையை குறியீடு செய்யலாம்.
 
-இந்தக் கருவி 30 சொல்வகைகள் கொண்ட அமிர்தா குறிச்சொல் தொகுப்பு (Amrita Tagset) படி குறியீடு செய்யத் தயார் செய்யப்பட்டுள்ளது. [அமிர்தா குறிச்சொல் தொகுப்பு Resources folder-ல் காண்க.](https://github.com/AshokR/TamilNLP/blob/master/Resources/AmritaTagset.txt) குறியீடு செய்த சொல்வங்கி (tagged corpus) பயன்படுத்தி, இயந்திர கற்றல் (machine learning) மூலம் இது செய்யப்பட்டது.
+இந்தக் கருவி 30 சொல்வகைகள் கொண்ட அமிர்தா குறிச்சொல் தொகுப்பு (Amrita Tagset) படி குறியீடு செய்யத் தயார் செய்யப்பட்டுள்ளது. [அமிர்தா குறிச்சொல் தொகுப்பு Resources folder-ல் காண்க.](https://github.com/AshokR/TamilNLP/blob/master/tamilnlp/Resources/AmritaTagset.txt) குறியீடு செய்த சொல்வங்கி (tagged corpus) பயன்படுத்தி, இயந்திர கற்றல் (machine learning) மூலம் இது செய்யப்பட்டது.
 
 ## RDRPOSTagger பயன்படுத்தி சொல்வகைக் குறியீடு செய்வது எப்படி?
 
@@ -44,12 +44,12 @@ This tool can be used for training the tagger for Tamil using a tagged corpus th
 * Add a space in front of all sentence-ending dots and question marks.
 3. Insert a carriage return at the end of each sentence so that there is one sentence per line.
 ## Convert your existing POS tag format to the one that the RDRPOSTagger expects
-I wrote a small Python script for converting the Amrita tag format that I had to the RDR format. [I have uploaded ConvertAmritaToRDR.py to the TamilNLP repo here](https://github.com/AshokR/TamilNLP/blob/master/ConvertAmritaToRDR.py).
+I wrote a small Python script for converting the Amrita tag format that I had to the RDR format. [I have uploaded ConvertAmritaToRDR.py to the TamilNLP repo here](https://github.com/AshokR/TamilNLP/blob/master/tamilnlp/ConvertAmritaToRDR.py).
 ## Training for Tamil using the clean formatted Tamil corpus
 Once the tagged corpus is available (RDR calls this the gold standard training corpus) and is in the RDRPOSTagger format, training is very simple:
 1. Change directory to
 `/your/path/RDRPOSTagger/pSCRDRtagger`
-2. [The Tamil text file that I used for training is here](https://github.com/AshokR/TamilNLP/blob/master/Resources/tamil_corpus_tagged_in_rdr_format.txt).
+2. [The Tamil text file that I used for training is here](https://github.com/AshokR/TamilNLP/blob/master/tamilnlp/Resources/tamil_corpus_tagged_in_rdr_format.txt).
 3. Run the command
 `python RDRPOSTagger.py train /your/path/tamil_corpus_tagged_in_rdr_format.txt` 
 If all goes well, this will produce two files. A model file with the extension .RDR and a lexicon file with an extension .DICT will be generated in the same directory containing the gold standard training corpus. These files can then be used for tagging raw Tamil text.
